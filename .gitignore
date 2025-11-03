@@ -1,0 +1,16 @@
+# STM32 build og IDE-filer
+Debug/
+Release/
+*.o
+*.d
+*.map
+*.elf
+*.bin
+*.hex
+*.lss
+*.list
+*.launch
+.settings/
+.mxproject
+.DS_Store
+Thumbs.db
